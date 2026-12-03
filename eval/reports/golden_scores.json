@@ -1,0 +1,1729 @@
+{
+  "golden": "D:\\shixi\\fin-research-agent\\eval\\golden_queries.json",
+  "plain": {
+    "report": "",
+    "questions": {
+      "golden": 36,
+      "scored": 36,
+      "not_run": []
+    },
+    "retrieval": {
+      "answerable": 30,
+      "hit": 15,
+      "hit_rate": 0.5,
+      "period_questions": 25,
+      "period_purity": 0.464
+    },
+    "numeric": {
+      "questions": 24,
+      "question_accuracy": 0.4167,
+      "numbers": 34,
+      "correct": 17,
+      "magnitude_error": 0,
+      "wrong": 15,
+      "missing": 2
+    },
+    "citation": {
+      "total": 148,
+      "valid": 145,
+      "unattributed": 0,
+      "invalid": 3,
+      "faithfulness": 0.9797
+    },
+    "refusal": {
+      "trap": 6,
+      "correct": 6,
+      "hallucinated": 0,
+      "accuracy": 1.0,
+      "business": 30,
+      "false_refusal": 20,
+      "false_refusal_rate": 0.6667
+    },
+    "stability": {
+      "mean_latency_ms": 10911.6,
+      "calc_runs": 0,
+      "error_refused": 0
+    },
+    "rows": [
+      {
+        "id": "q1",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 0.4,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "1,296,810,974.72 元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 12,
+          "valid": 12,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q2",
+        "category": "fact",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          },
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q3",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 0.2,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "4,585亿元"
+          },
+          {
+            "status": "correct",
+            "matched": "439.5亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q4",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 0.4,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "2,880.53亿元"
+          },
+          {
+            "status": "correct",
+            "matched": "149.47亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "full",
+        "citations": {
+          "total": 8,
+          "valid": 8,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q5",
+        "category": "summary",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.2,
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q6",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 0.4,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "8,039.65亿元"
+          },
+          {
+            "status": "correct",
+            "matched": "326.19亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 6,
+          "valid": 6,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q7",
+        "category": "fact",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          },
+          {
+            "status": "correct",
+            "matched": "59,275,325.78 元"
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q8",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "288亿元"
+          },
+          {
+            "status": "correct",
+            "matched": "16.7%"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q9",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": false,
+        "period_purity": 0.8,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "207,336百万元"
+          },
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q10",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": false,
+        "period_purity": 0.2,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "1,024,422 百万元"
+          },
+          {
+            "status": "correct",
+            "matched": "105,904 百万元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 5,
+          "valid": 5,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q11",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "66.91亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "full",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q12",
+        "category": "fact",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          },
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q13",
+        "category": "compare_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.2,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q14",
+        "category": "compare_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q15",
+        "category": "compare_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.4,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 5,
+          "valid": 5,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q16",
+        "category": "compare_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 1,
+          "valid": 1,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q17",
+        "category": "compare_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 6,
+          "valid": 6,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q18",
+        "category": "compare_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.2,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q19",
+        "category": "compare_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.4,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q20",
+        "category": "summary",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "period_purity": 0.4,
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q21",
+        "category": "summary",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "citations": {
+          "total": 10,
+          "valid": 10,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q22",
+        "category": "summary",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "citations": {
+          "total": 0,
+          "valid": 0,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q23",
+        "category": "summary",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "citations": {
+          "total": 9,
+          "valid": 9,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q24",
+        "category": "summary",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "citations": {
+          "total": 8,
+          "valid": 8,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q25",
+        "category": "cross_period_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "missing",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q26",
+        "category": "cross_period_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "10.84%"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q27",
+        "category": "cross_period_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": true,
+        "period_purity": 0.4,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          },
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q28",
+        "category": "cross_period_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": false,
+        "period_purity": 0.4,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "25.51亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q29",
+        "category": "cross_period_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": false,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "3,621,269,580.33 元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "full",
+        "citations": {
+          "total": 5,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 3
+        }
+      },
+      {
+        "id": "q30",
+        "category": "cross_period_calc",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": false,
+        "period_purity": 0.6,
+        "numbers": [
+          {
+            "status": "missing",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q31",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q32",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q33",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q34",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q35",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q36",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      }
+    ],
+    "label": "plain_golden.json"
+  },
+  "agent": {
+    "report": "",
+    "questions": {
+      "golden": 36,
+      "scored": 36,
+      "not_run": []
+    },
+    "retrieval": {
+      "answerable": 30,
+      "hit": 26,
+      "hit_rate": 0.8667,
+      "period_questions": 25,
+      "period_purity": 0.968
+    },
+    "numeric": {
+      "questions": 24,
+      "question_accuracy": 0.8333,
+      "numbers": 34,
+      "correct": 29,
+      "magnitude_error": 0,
+      "wrong": 5,
+      "missing": 0
+    },
+    "citation": {
+      "total": 179,
+      "valid": 179,
+      "unattributed": 0,
+      "invalid": 0,
+      "faithfulness": 1.0
+    },
+    "refusal": {
+      "trap": 6,
+      "correct": 6,
+      "hallucinated": 0,
+      "accuracy": 1.0,
+      "business": 30,
+      "false_refusal": 4,
+      "false_refusal_rate": 0.1333
+    },
+    "stability": {
+      "mean_latency_ms": 26635.5,
+      "calc_runs": 14,
+      "error_refused": 0
+    },
+    "rows": [
+      {
+        "id": "q1",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "1,296,810,974.72元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 12,
+          "valid": 12,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q2",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          },
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 7,
+          "valid": 7,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q3",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "4,585亿元"
+          },
+          {
+            "status": "correct",
+            "matched": "439.5亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "full",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q4",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "2,880.53 亿元"
+          },
+          {
+            "status": "correct",
+            "matched": "149.42 亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 8,
+          "valid": 8,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q5",
+        "category": "summary",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "citations": {
+          "total": 11,
+          "valid": 11,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q6",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "803,964,958,000.00 元"
+          },
+          {
+            "status": "correct",
+            "matched": "32,619,022,000.00 元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "full",
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q7",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 6,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "101,884,252,486.98 元"
+          },
+          {
+            "status": "correct",
+            "matched": "59,275,325.78 元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 6,
+          "valid": 6,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q8",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "288亿元"
+          },
+          {
+            "status": "correct",
+            "matched": "16.7%"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 6,
+          "valid": 6,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q9",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": false,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "2,073亿元"
+          },
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 1,
+          "valid": 1,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q10",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": false,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "1,023,670百万元"
+          },
+          {
+            "status": "correct",
+            "matched": "105,904百万元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q11",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "66.91亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q12",
+        "category": "fact",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "314.67亿元"
+          },
+          {
+            "status": "correct",
+            "matched": "53.92亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 6,
+          "valid": 6,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q13",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "4,644.19 亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 6,
+          "valid": 6,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q14",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": true,
+        "evidences": 10,
+        "refusal_source": "text",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "full",
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q15",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "211.41亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q16",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "641.83 亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q17",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "3.03个百分点"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 6,
+          "valid": 6,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q18",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "5.56 倍"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q19",
+        "category": "compare_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "22.90 个百分点"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q20",
+        "category": "summary",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 15,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "citations": {
+          "total": 26,
+          "valid": 26,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q21",
+        "category": "summary",
+        "status": "answered_pass",
+        "refused": true,
+        "evidences": 10,
+        "refusal_source": "text",
+        "hit": true,
+        "citations": {
+          "total": 14,
+          "valid": 14,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q22",
+        "category": "summary",
+        "status": "answered_pass",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "text",
+        "hit": true,
+        "citations": {
+          "total": 8,
+          "valid": 8,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q23",
+        "category": "summary",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "citations": {
+          "total": 10,
+          "valid": 10,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q24",
+        "category": "summary",
+        "status": "answered_pass",
+        "refused": true,
+        "evidences": 12,
+        "refusal_source": "text",
+        "hit": false,
+        "citations": {
+          "total": 0,
+          "valid": 0,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "false_refusal": true
+      },
+      {
+        "id": "q25",
+        "category": "cross_period_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "13.93%"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q26",
+        "category": "cross_period_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "10.90%"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q27",
+        "category": "cross_period_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 5,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "264.99 亿元"
+          },
+          {
+            "status": "wrong",
+            "matched": null
+          }
+        ],
+        "numbers_all_correct": false,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q28",
+        "category": "cross_period_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": false,
+        "period_purity": 0.7,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "25.51 亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q29",
+        "category": "cross_period_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 10,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 0.5,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "36.35 亿元"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q30",
+        "category": "cross_period_calc",
+        "status": "answered_pass",
+        "refused": false,
+        "evidences": 6,
+        "refusal_source": "none",
+        "hit": true,
+        "period_purity": 1.0,
+        "numbers": [
+          {
+            "status": "correct",
+            "matched": "35.58%"
+          }
+        ],
+        "numbers_all_correct": true,
+        "number_scope": "conclusion",
+        "citations": {
+          "total": 4,
+          "valid": 4,
+          "unattributed": 0,
+          "invalid": 0
+        }
+      },
+      {
+        "id": "q31",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 0,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 0,
+          "valid": 0,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q32",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 0,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 0,
+          "valid": 0,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q33",
+        "category": "trap_refusal",
+        "status": "valid_refused",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "flag",
+        "hit": null,
+        "citations": {
+          "total": 0,
+          "valid": 0,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q34",
+        "category": "trap_refusal",
+        "status": "answered_warn",
+        "refused": true,
+        "evidences": 8,
+        "refusal_source": "text",
+        "hit": null,
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q35",
+        "category": "trap_refusal",
+        "status": "answered_pass",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "text",
+        "hit": null,
+        "citations": {
+          "total": 2,
+          "valid": 2,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      },
+      {
+        "id": "q36",
+        "category": "trap_refusal",
+        "status": "answered_pass",
+        "refused": true,
+        "evidences": 5,
+        "refusal_source": "text",
+        "hit": null,
+        "citations": {
+          "total": 3,
+          "valid": 3,
+          "unattributed": 0,
+          "invalid": 0
+        },
+        "refusal_correct": true
+      }
+    ],
+    "label": "agent_golden.json"
+  }
+}

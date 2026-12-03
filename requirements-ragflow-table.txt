@@ -1,0 +1,4 @@
+# Optional Windows adapter, alongside requirements-deepdoc-sample.txt.
+# Official RagTokenizer/datrie is replaced explicitly; not a full RAGFlow install.
+jieba==0.42.1
+lxml==6.1.1

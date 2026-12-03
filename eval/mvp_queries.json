@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "description": "美的/格力端到端 MVP 验收题。gold 只标 doc + page，gold_answer 待人工补写。v2 为每道题补 fiscal_period / report_year 过滤，避免同公司其他报告期挤占召回位。",
+  "queries": [
+    {
+      "id": "q1_fact_gree_nonrecurring",
+      "type": "fact",
+      "question": "格力电器2025年非经常性损益项目及金额合计是多少？",
+      "filters": {"doc_type": "filing", "companies": ["格力电器"], "fiscal_period": "annual", "report_year": 2025},
+      "gold": [
+        {"doc": "格力电器：2025年年度报告", "pages": [8]}
+      ],
+      "gold_answer": null,
+      "notes": "表 chunk 位于第 8 页，单位：元。格力另有 2026 半年报/三季报，annual+2025 可排除。"
+    },
+    {
+      "id": "q2_fact_midea_q3",
+      "type": "fact",
+      "question": "美的集团2026年前三季度营业收入和归属于上市公司股东的净利润是多少？",
+      "filters": {"doc_type": "filing", "companies": ["美的集团"], "fiscal_period": "q3", "report_year": 2026},
+      "gold": [
+        {"doc": "美的集团：2026年第三季度报告", "pages": [2]}
+      ],
+      "gold_answer": null,
+      "notes": "繁体报表，主要財務數據在第 2 页，金额单位为千元。q3 过滤用于区分同年的 2026 中期报告（semi_annual）。"
+    },
+    {
+      "id": "q3_fact_midea_2025_revenue",
+      "type": "fact",
+      "question": "美的集团2025年营业总收入和归母净利润是多少？",
+      "filters": {"doc_type": "filing", "companies": ["美的集团"], "fiscal_period": "annual", "report_year": 2025},
+      "gold": [
+        {"doc": "美的集团：2025年度报告", "pages": [26]}
+      ],
+      "gold_answer": null,
+      "notes": "管理层讨论与分析第 26 页披露营业总收入 4,585 亿元、归母净利润 439.5 亿元。"
+    },
+    {
+      "id": "q4_compare_2025_revenue_profit",
+      "type": "compare",
+      "question": "对比美的集团和格力电器2025年的营业收入与归母净利润，谁更高？",
+      "filters": {"doc_type": "filing", "companies": ["美的集团", "格力电器"], "fiscal_period": "annual", "report_year": 2025},
+      "gold": [
+        {"doc": "美的集团：2025年度报告", "pages": [26]},
+        {"doc": "格力电器：2025年年度报告", "pages": [7]}
+      ],
+      "gold_answer": null,
+      "notes": "两篇文档各一条 gold；Recall@5 按 gold 覆盖率计算。口径必须同为 2025 年度报告，否则跨期对比无意义。"
+    },
+    {
+      "id": "q5_summary_business_strategy",
+      "type": "summary",
+      "question": "美的集团和格力电器2025年年报披露的核心业务结构和未来战略重点有什么差异？",
+      "filters": {"doc_type": "filing", "companies": ["美的集团", "格力电器"], "fiscal_period": "annual", "report_year": 2025},
+      "gold": [
+        {"doc": "美的集团：2025年度报告", "pages": [7, 8, 9, 15, 16]},
+        {"doc": "格力电器：2025年年度报告", "pages": [13, 14, 37]}
+      ],
+      "gold_answer": null,
+      "notes": "美的业务概览 p7-9 + 致股东战略 p15-16；格力主营业务分析 p13-14 + 未来发展展望 p37。汇总型题目对召回要求最高。"
+    }
+  ]
+}

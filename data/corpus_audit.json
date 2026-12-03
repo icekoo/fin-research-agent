@@ -1,0 +1,26 @@
+{
+  "integrity_passed": true,
+  "processed_documents": 40,
+  "failed_documents": 0,
+  "unique_chunks": 10573,
+  "parents": 2615,
+  "counts": {
+    "text": 6257,
+    "embedding_ready": 10206,
+    "over_embedding_budget": 162,
+    "table": 4316
+  },
+  "diagnostics": {
+    "wide_table_check": 43,
+    "embedding_budget_exceeded": 13,
+    "numeric_pages_without_table_structure": 15,
+    "rejected_degenerate_table": 2583,
+    "low_text_page": 9,
+    "visual_candidate_needs_review": 43,
+    "cross_page_table_needs_review": 19,
+    "coordinate_mapping_required": 2
+  },
+  "errors": [],
+  "source_hashes_unchanged": true,
+  "scope": "Structural integrity only; not manual verification of all cells or financial metadata"
+}

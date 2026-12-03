@@ -1,0 +1,38 @@
+# Official visual model weights are local runtime assets, not source code.
+data/models/
+
+# Local credentials
+.env
+.env.local
+
+# Raw corpus and every derivation of it (2.2 GB): re-buildable from data/raw_pdfs
+# via the ingestion pipeline, never versioned. Keeps clones small; the pipeline
+# that regenerates them lives in src/ingestion.
+data/raw_pdfs/
+data/chunks/
+data/parsed_md/
+
+# Derived retrieval indexes
+data/index/
+data/index_mvp/
+data/review_queue.json
+
+# Batch-run scratch output and resume ledgers
+output/
+tmp/
+*.partial.jsonl
+
+# Derived evaluation reports: everything is re-generable by rerunning the harness,
+# but the v1.0 evidence set is kept so the published numbers stay auditable.
+eval/reports/*
+!eval/reports/plain_golden.json
+!eval/reports/agent_golden.json
+!eval/reports/agent_golden_v2.json
+!eval/reports/golden_scores.json
+!eval/reports/golden_scores_v2.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

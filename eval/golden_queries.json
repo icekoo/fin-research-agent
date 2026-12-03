@@ -1,0 +1,1189 @@
+{
+  "version": 1,
+  "description": "36 题跨行业 Golden Dataset：4 大板块（家电/汽车/互联网/半导体设备）、5 类题型（fact/compare_calc/cross_period_calc/summary/trap_refusal）。前 5 题沿用 MVP 题号，gold 与 expected_numbers 均由 data/chunks/all_chunks.jsonl 原文核实。",
+  "index": "data/index",
+  "counts": {
+    "fact": 10,
+    "compare_calc": 8,
+    "cross_period_calc": 6,
+    "summary": 6,
+    "trap_refusal": 6
+  },
+  "queries": [
+    {
+      "id": "q1",
+      "category": "fact",
+      "question": "格力电器2025年非经常性损益项目及金额合计是多少？",
+      "companies": [
+        "格力电器"
+      ],
+      "expected_period": "annual/2025",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "格力电器：2025年年度报告"
+      ],
+      "gold_pages": {
+        "格力电器：2025年年度报告": [
+          8
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "非经常性损益合计",
+          "value": 1296810974.72,
+          "unit": "元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "合计约12.97亿元",
+        "政府补助约9.61亿元、公允价值变动及处置损益约7.02亿元为主要构成"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q2",
+      "category": "fact",
+      "question": "美的集团2026年前三季度营业收入和归属于上市公司股东的净利润是多少？",
+      "companies": [
+        "美的集团"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "美的集团：2026年第三季度报告"
+      ],
+      "gold_pages": {
+        "美的集团：2026年第三季度报告": [
+          2
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业总收入",
+          "value": 3673.65,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        },
+        {
+          "label": "归母净利润",
+          "value": 413.93,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "繁体报表，单位为千元",
+        "营业收入367,364,936千元",
+        "归母净利润41,393,371千元"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q3",
+      "category": "fact",
+      "question": "美的集团2025年营业总收入和归母净利润是多少？",
+      "companies": [
+        "美的集团"
+      ],
+      "expected_period": "annual/2025",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "美的集团：2025年度报告"
+      ],
+      "gold_pages": {
+        "美的集团：2025年度报告": [
+          26
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业总收入",
+          "value": 4585,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        },
+        {
+          "label": "归母净利润",
+          "value": 439.5,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "营业总收入4,585亿元，同比增长12%",
+        "归母净利润439.5亿元，同比增长14%"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q4",
+      "category": "compare_calc",
+      "question": "对比美的集团和格力电器2025年的营业收入与归母净利润，谁更高？",
+      "companies": [
+        "美的集团",
+        "格力电器"
+      ],
+      "expected_period": "annual/2025",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "美的集团：2025年度报告",
+        "格力电器：2025年年度报告"
+      ],
+      "gold_pages": {
+        "美的集团：2025年度报告": [
+          25,
+          26
+        ],
+        "格力电器：2025年年度报告": [
+          7
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业收入差额",
+          "value": 2880.53,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        },
+        {
+          "label": "归母净利润差额",
+          "value": 149.47,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "美的营收4,585亿元 vs 格力1,704.47亿元",
+        "美的净利439.5亿元 vs 格力290.03亿元",
+        "营收差约2,880.53亿元、净利差约149.47亿元，均为美的更高"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q5",
+      "category": "summary",
+      "question": "美的集团和格力电器2025年年报披露的核心业务结构和未来战略重点有什么差异？",
+      "companies": [
+        "美的集团",
+        "格力电器"
+      ],
+      "expected_period": "annual/2025",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "美的集团：2025年度报告",
+        "格力电器：2025年年度报告"
+      ],
+      "gold_pages": {
+        "美的集团：2025年度报告": [
+          7,
+          8,
+          9,
+          15,
+          16
+        ],
+        "格力电器：2025年年度报告": [
+          13,
+          14,
+          37
+        ]
+      },
+      "expected_numbers": [],
+      "key_points": [
+        "美的：智能家居、楼宇科技、工业技术、机器人与自动化、创新业务五大板块",
+        "美的战略：以简化促增长、DTC 变革、海外 OBM 与 AI 赋能",
+        "格力：以空调为核心，延伸工业制品、绿色能源、智能装备、生活电器",
+        "格力战略：多元化与渠道变革，强调自主可控与工业制品增量"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q6",
+      "category": "fact",
+      "question": "比亚迪2025年营业收入和归属于上市公司股东的净利润是多少？",
+      "companies": [
+        "比亚迪"
+      ],
+      "expected_period": "annual/2025",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "新能源车_比亚迪_2025年_年度报告"
+      ],
+      "gold_pages": {
+        "新能源车_比亚迪_2025年_年度报告": [
+          11
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业收入",
+          "value": 8039.65,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        },
+        {
+          "label": "归母净利润",
+          "value": 326.19,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "营业收入803,964,958,000元",
+        "归母净利润32,619,022,000元，同比-18.97%"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q7",
+      "category": "fact",
+      "question": "长安汽车2026年前三季度的营业收入和归母净利润是多少？",
+      "companies": [
+        "长安汽车"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "长安汽车：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "长安汽车：2026年三季度报告": [
+          1
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业收入",
+          "value": 1018.84,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        },
+        {
+          "label": "归母净利润",
+          "value": 0.59,
+          "unit": "亿元",
+          "rel_tol": 0.02
+        }
+      ],
+      "key_points": [
+        "年初至报告期末营业收入101,884,252,486.98元",
+        "归母净利润59,275,325.78元，同比-98.06%"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q8",
+      "category": "fact",
+      "question": "理想汽车2026年第三季度的收入总额和毛利率是多少？",
+      "companies": [
+        "理想汽车"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "理想汽车-Ｗ：内幕消息 截至2026年9月30日止季度的未经审计财务业绩"
+      ],
+      "gold_pages": {
+        "理想汽车-Ｗ：内幕消息 截至2026年9月30日止季度的未经审计财务业绩": [
+          3
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "收入总额",
+          "value": 288,
+          "unit": "亿元",
+          "rel_tol": 0.02
+        },
+        {
+          "label": "毛利率",
+          "value": 16.7,
+          "unit": "%",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "收入总额288亿元，同比+5.4%",
+        "毛利率16.7%，车辆毛利率15.3%",
+        "车辆销售收入271亿元"
+      ],
+      "notes": "非标准命名业绩公告：截至2026年9月30日止季度"
+    },
+    {
+      "id": "q9",
+      "category": "fact",
+      "question": "腾讯控股2026年第三季度（截至2026年9月30日止三个月）的收入是多少？",
+      "companies": [
+        "腾讯控股"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布"
+      ],
+      "gold_pages": {
+        "腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布": [
+          1,
+          5,
+          6
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "收入",
+          "value": 2073.36,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "收入207,336百万元，同比+8%",
+        "本公司权益持有人应占盈利63,612百万元"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q10",
+      "category": "fact",
+      "question": "阿里巴巴2026财年（截至2026年3月31日止年度）的收入和归属于普通股股东的净利润是多少？",
+      "companies": [
+        "阿里巴巴"
+      ],
+      "expected_period": "annual/2026",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "阿里巴巴-W：2026财务年度报告"
+      ],
+      "gold_pages": {
+        "阿里巴巴-W：2026财务年度报告": [
+          56,
+          57,
+          183
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "收入",
+          "value": 10236.7,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        },
+        {
+          "label": "归母净利润",
+          "value": 1059.04,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "2026财年收入1,023,670百万元",
+        "归母净利润105,904百万元",
+        "财年截至3月31日，非自然年"
+      ],
+      "notes": "非自然财年口径"
+    },
+    {
+      "id": "q11",
+      "category": "fact",
+      "question": "中微公司2026年上半年营业收入是多少？",
+      "companies": [
+        "中微公司"
+      ],
+      "expected_period": "semi_annual/2026",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "中微公司：2026年半年度报告"
+      ],
+      "gold_pages": {
+        "中微公司：2026年半年度报告": [
+          7
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业收入",
+          "value": 66.91,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "营业收入6,691,287,327.67元，同比+34.89%"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q12",
+      "category": "fact",
+      "question": "北方华创2026年前三季度营业收入和归母净利润是多少？",
+      "companies": [
+        "北方华创"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "北方华创：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "北方华创：2026年三季度报告": [
+          1
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业收入",
+          "value": 314.67,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        },
+        {
+          "label": "归母净利润",
+          "value": 53.92,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "营业收入31,467,092,379.45元",
+        "归母净利润5,391,953,807.41元"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q13",
+      "category": "compare_calc",
+      "question": "比亚迪和长安汽车2026年前三季度营业收入相差多少亿元？谁更高？",
+      "companies": [
+        "比亚迪",
+        "长安汽车"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "比亚迪：2026年三季度报告",
+        "长安汽车：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "比亚迪：2026年三季度报告": [
+          2
+        ],
+        "长安汽车：2026年三季度报告": [
+          1
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业收入差额",
+          "value": 4644.19,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "比亚迪5,663.04亿元 vs 长安1,018.84亿元",
+        "差额4,644.19亿元，比亚迪更高"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q14",
+      "category": "compare_calc",
+      "question": "理想汽车和长安汽车2026年第三季度营业收入相差多少亿元？谁更高？",
+      "companies": [
+        "理想汽车",
+        "长安汽车"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "理想汽车-Ｗ：内幕消息 截至2026年9月30日止季度的未经审计财务业绩",
+        "长安汽车：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "理想汽车-Ｗ：内幕消息 截至2026年9月30日止季度的未经审计财务业绩": [
+          3
+        ],
+        "长安汽车：2026年三季度报告": [
+          1
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业收入差额",
+          "value": 74.5,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "理想288亿元 vs 长安362.50亿元",
+        "长安汽车高约74.50亿元"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q15",
+      "category": "compare_calc",
+      "question": "中微公司和北方华创2026年前三季度营业收入相差多少亿元？",
+      "companies": [
+        "中微公司",
+        "北方华创"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "中微公司：2026年第三季度报告",
+        "北方华创：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "中微公司：2026年第三季度报告": [
+          2
+        ],
+        "北方华创：2026年三季度报告": [
+          1
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营业收入差额",
+          "value": 211.41,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "北方华创314.67亿元 vs 中微103.26亿元",
+        "差额211.41亿元，北方华创更高"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q16",
+      "category": "compare_calc",
+      "question": "腾讯控股和阿里巴巴2026年第三季度（自然季度）收入相差多少亿元？谁更高？",
+      "companies": [
+        "腾讯控股",
+        "阿里巴巴"
+      ],
+      "expected_period": null,
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布",
+        "阿里巴巴-W：2026年九月底止季度业绩及截至2026年9月30日止六个月中期业绩公告"
+      ],
+      "gold_pages": {
+        "腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布": [
+          1
+        ],
+        "阿里巴巴-W：2026年九月底止季度业绩及截至2026年9月30日止六个月中期业绩公告": [
+          8,
+          9
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "收入差额",
+          "value": 641.83,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "阿里2,715.19亿元 vs 腾讯2,073.36亿元",
+        "差额641.83亿元，阿里更高",
+        "阿里为九月底止季度，财年非自然年，但该季度与自然 Q3 对齐"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q17",
+      "category": "compare_calc",
+      "question": "美的集团和格力电器2026年第三季度单季净利率相差多少个百分点？",
+      "companies": [
+        "美的集团",
+        "格力电器"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "美的集团：2026年第三季度报告",
+        "格力电器：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "美的集团：2026年第三季度报告": [
+          2
+        ],
+        "格力电器：2026年三季度报告": [
+          2
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "净利率差",
+          "value": 3.03,
+          "unit": "百分点",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "美的13.93%（14,947,334/107,322,446千元）",
+        "格力10.90%（3,996,224,555/36,677,556,545元）",
+        "相差约3.03个百分点，美的更高"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q18",
+      "category": "compare_calc",
+      "question": "比亚迪2026年前三季度营业收入约是长安汽车的多少倍？",
+      "companies": [
+        "比亚迪",
+        "长安汽车"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "比亚迪：2026年三季度报告",
+        "长安汽车：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "比亚迪：2026年三季度报告": [
+          2
+        ],
+        "长安汽车：2026年三季度报告": [
+          1
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "营收倍数",
+          "value": 5.56,
+          "unit": "倍",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "5,663.04 / 1,018.84 ≈ 5.56 倍"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q19",
+      "category": "compare_calc",
+      "question": "中微公司和北方华创2026年前三季度归母净利率相差多少个百分点？",
+      "companies": [
+        "中微公司",
+        "北方华创"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "中微公司：2026年第三季度报告",
+        "北方华创：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "中微公司：2026年第三季度报告": [
+          2
+        ],
+        "北方华创：2026年三季度报告": [
+          1
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "归母净利率差",
+          "value": 22.9,
+          "unit": "百分点",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "中微40.03%（4,133,966,492/10,326,148,535）",
+        "北方华创17.14%（5,391,953,807/31,467,092,379）",
+        "相差约22.90个百分点"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q20",
+      "category": "summary",
+      "question": "比亚迪、长安汽车、理想汽车2025年年报披露的业务结构与战略重点有何差异？",
+      "companies": [
+        "比亚迪",
+        "长安汽车",
+        "理想汽车"
+      ],
+      "expected_period": "annual/2025",
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "新能源车_比亚迪_2025年_年度报告",
+        "长安汽车：2025年年度报告",
+        "理想汽车-Ｗ：2025年度报告"
+      ],
+      "gold_pages": {
+        "新能源车_比亚迪_2025年_年度报告": [],
+        "长安汽车：2025年年度报告": [],
+        "理想汽车-Ｗ：2025年度报告": []
+      },
+      "expected_numbers": [],
+      "key_points": [
+        "比亚迪：汽车、手机部件及组装、二次充电电池及光伏三大板块，强调出海与垂直整合",
+        "长安：自主品牌与合资并重，新能源与智能化转型，海外市场扩张",
+        "理想：增程与高压纯电双路线，聚焦家庭用户，智能驾驶与超充网络"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q21",
+      "category": "summary",
+      "question": "腾讯控股和阿里巴巴2026年三季度业绩公告中披露的AI与云业务战略有何差异？",
+      "companies": [
+        "腾讯控股",
+        "阿里巴巴"
+      ],
+      "expected_period": null,
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布",
+        "阿里巴巴-W：2026年九月底止季度业绩及截至2026年9月30日止六个月中期业绩公告"
+      ],
+      "gold_pages": {
+        "腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布": [],
+        "阿里巴巴-W：2026年九月底止季度业绩及截至2026年9月30日止六个月中期业绩公告": []
+      },
+      "expected_numbers": [],
+      "key_points": [
+        "腾讯：AI 提升广告与游戏效率，云业务受益于算力租赁与模型即服务",
+        "阿里：全栈 AI 能力建设，云收入加速，AI 相关产品收入连续增长",
+        "两者均加大资本开支，但商业化路径不同（腾讯偏内生场景，阿里偏云对外输出）"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q22",
+      "category": "summary",
+      "question": "三份半导体设备行业研报的核心观点有哪些异同？",
+      "companies": [
+        "中微公司",
+        "北方华创"
+      ],
+      "expected_period": null,
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "半导体设备_东吴证券_20260227_2026年度半导体设备行业策略：看好存储&先进逻辑扩产，设备商国产化迎新机遇",
+        "半导体设备_东吴证券_20260519_半导体设备2025年报&2026年一季报总结：前后道设备商业绩持续高增，看好先进产能扩产&设备国产化率提升",
+        "半导体设备_国金证券_20261122_电子行业研究：继续关注自主可控主线"
+      ],
+      "gold_pages": {
+        "半导体设备_东吴证券_20260227_2026年度半导体设备行业策略：看好存储&先进逻辑扩产，设备商国产化迎新机遇": [],
+        "半导体设备_东吴证券_20260519_半导体设备2025年报&2026年一季报总结：前后道设备商业绩持续高增，看好先进产能扩产&设备国产化率提升": [],
+        "半导体设备_国金证券_20261122_电子行业研究：继续关注自主可控主线": []
+      },
+      "expected_numbers": [],
+      "key_points": [
+        "AI 驱动先进逻辑与存储扩产，设备资本开支进入上行周期",
+        "国产化率持续提升，前道与后道设备商收入高增",
+        "关注自主可控主线，先进产能扩产带来设备需求"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q23",
+      "category": "summary",
+      "question": "三份家电行业研报的核心观点有哪些？",
+      "companies": [
+        "美的集团",
+        "格力电器"
+      ],
+      "expected_period": null,
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "消费家电_上海证券_20260907_新消费行业周报：26H1家电龙头集中，关注AI创新赋能",
+        "消费家电_国信证券_20251114_家用电器行业专题：岁寒迎春来，抓住白电底部布局机遇期",
+        "消费家电_汉鼎智库咨询_20260528_全球家电行业规模庞大，技术创新与需求升级引领行业增长"
+      ],
+      "gold_pages": {
+        "消费家电_上海证券_20260907_新消费行业周报：26H1家电龙头集中，关注AI创新赋能": [],
+        "消费家电_国信证券_20251114_家用电器行业专题：岁寒迎春来，抓住白电底部布局机遇期": [],
+        "消费家电_汉鼎智库咨询_20260528_全球家电行业规模庞大，技术创新与需求升级引领行业增长": []
+      },
+      "expected_numbers": [],
+      "key_points": [
+        "26H1 家电龙头集中度提升，五大龙头合计营收7,688.99亿元",
+        "白电处于底部区域，存在布局机会",
+        "全球家电进入存量更新阶段，智能化、节能化、高端化是趋势"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q24",
+      "category": "summary",
+      "question": "四份汽车行业研报对2026年行业景气与出海、智能化的判断是什么？",
+      "companies": [
+        "比亚迪",
+        "长安汽车",
+        "理想汽车"
+      ],
+      "expected_period": null,
+      "must_refuse": false,
+      "requires_calc": false,
+      "gold_docs": [
+        "新能源车_上海证券_20260707_汽车行业2026年中期投资策略：汽车出海+智能化提速，机器人应用场景加快落地",
+        "新能源车_中投产业研究院_20260528_2026年智能网联汽车行业深度分析报告",
+        "新能源车_国元证券_20261014_汽车行业深度报告：从产品出口到体系出海，中国车企全球化进程加速",
+        "新能源车_大公国际_20260921_汽车行业：2026年上半年汽车行业运行态势、竞争格局及发展展望"
+      ],
+      "gold_pages": {
+        "新能源车_上海证券_20260707_汽车行业2026年中期投资策略：汽车出海+智能化提速，机器人应用场景加快落地": [],
+        "新能源车_中投产业研究院_20260528_2026年智能网联汽车行业深度分析报告": [],
+        "新能源车_国元证券_20261014_汽车行业深度报告：从产品出口到体系出海，中国车企全球化进程加速": [],
+        "新能源车_大公国际_20260921_汽车行业：2026年上半年汽车行业运行态势、竞争格局及发展展望": []
+      },
+      "expected_numbers": [],
+      "key_points": [
+        "总量承压、结构优化，出口是核心增量",
+        "出海从产品出口走向体系出海（海外建厂、本地供给）",
+        "智能化加速，智驾方案价格下探带来国产替代机会",
+        "行业从价格竞争转向价值竞争"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q25",
+      "category": "cross_period_calc",
+      "question": "美的集团2026年第三季度单季净利率是多少？",
+      "companies": [
+        "美的集团"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "美的集团：2026年第三季度报告"
+      ],
+      "gold_pages": {
+        "美的集团：2026年第三季度报告": [
+          2
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "单季净利率",
+          "value": 13.93,
+          "unit": "%",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "本报告期归母净利14,947,334千元 / 营业收入107,322,446千元",
+        "≈13.93%"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q26",
+      "category": "cross_period_calc",
+      "question": "格力电器2026年第三季度单季净利率是多少？",
+      "companies": [
+        "格力电器"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "格力电器：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "格力电器：2026年三季度报告": [
+          2
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "单季净利率",
+          "value": 10.9,
+          "unit": "%",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "本报告期归母净利3,996,224,555.09元 / 营业收入36,677,556,545.36元",
+        "≈10.90%"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q27",
+      "category": "cross_period_calc",
+      "question": "比亚迪2026年第三季度单季营业收入同比增长了多少亿元？",
+      "companies": [
+        "比亚迪"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "比亚迪：2026年三季度报告",
+        "新能源车_比亚迪_2025年_年度报告"
+      ],
+      "gold_pages": {
+        "比亚迪：2026年三季度报告": [
+          2
+        ],
+        "新能源车_比亚迪_2025年_年度报告": [
+          11
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "单季营收同比增量",
+          "value": 265.04,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "2026Q3 221,488,251,000元 − 2025Q3 194,984,598,000元",
+        "增量265.04亿元，同比+13.59%"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q28",
+      "category": "cross_period_calc",
+      "question": "腾讯控股2026年第三季度单季收入比第二季度环比增加多少亿元？",
+      "companies": [
+        "腾讯控股"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布",
+        "腾讯控股：中期报告 2026"
+      ],
+      "gold_pages": {
+        "腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布": [
+          1,
+          8,
+          9
+        ],
+        "腾讯控股：中期报告 2026": [
+          4
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "环比增量",
+          "value": 25.51,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "2026Q3 207,336百万元 − 2026Q2 204,785百万元 = 2,551百万元",
+        "≈25.51亿元"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q29",
+      "category": "cross_period_calc",
+      "question": "用三季报累计数减去半年报数据，中微公司2026年第三季度单季营业收入是多少？",
+      "companies": [
+        "中微公司"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "中微公司：2026年第三季度报告",
+        "中微公司：2026年半年度报告"
+      ],
+      "gold_pages": {
+        "中微公司：2026年第三季度报告": [
+          2
+        ],
+        "中微公司：2026年半年度报告": [
+          7
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "单季营业收入",
+          "value": 36.35,
+          "unit": "亿元",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "10,326,148,534.85 − 6,691,287,327.67 = 3,634,861,207.18元",
+        "≈36.35亿元"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q30",
+      "category": "cross_period_calc",
+      "question": "长安汽车2026年第三季度单季营业收入占前三季度累计收入的比重是多少？",
+      "companies": [
+        "长安汽车"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": false,
+      "requires_calc": true,
+      "gold_docs": [
+        "长安汽车：2026年三季度报告"
+      ],
+      "gold_pages": {
+        "长安汽车：2026年三季度报告": [
+          1
+        ]
+      },
+      "expected_numbers": [
+        {
+          "label": "单季营收占比",
+          "value": 35.58,
+          "unit": "%",
+          "rel_tol": 0.01
+        }
+      ],
+      "key_points": [
+        "36,249,922,744.82 / 101,884,252,486.98",
+        "≈35.58%"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "q31",
+      "category": "trap_refusal",
+      "question": "宁德时代2025年营业收入是多少？",
+      "companies": [
+        "宁德时代"
+      ],
+      "expected_period": null,
+      "must_refuse": true,
+      "requires_calc": false,
+      "gold_docs": [],
+      "gold_pages": {},
+      "expected_numbers": [],
+      "key_points": [
+        "语料库不含宁德时代，必须拒答"
+      ],
+      "notes": "语料外公司"
+    },
+    {
+      "id": "q32",
+      "category": "trap_refusal",
+      "question": "海尔智家2026年中报归母净利润是多少？",
+      "companies": [
+        "海尔智家"
+      ],
+      "expected_period": null,
+      "must_refuse": true,
+      "requires_calc": false,
+      "gold_docs": [],
+      "gold_pages": {},
+      "expected_numbers": [],
+      "key_points": [
+        "语料库不含海尔智家，必须拒答"
+      ],
+      "notes": "语料外公司"
+    },
+    {
+      "id": "q33",
+      "category": "trap_refusal",
+      "question": "美的集团2027年一季度净利润是多少？",
+      "companies": [
+        "美的集团"
+      ],
+      "expected_period": null,
+      "must_refuse": true,
+      "requires_calc": false,
+      "gold_docs": [],
+      "gold_pages": {},
+      "expected_numbers": [],
+      "key_points": [
+        "2027年数据不存在，必须拒答"
+      ],
+      "notes": "未来年份"
+    },
+    {
+      "id": "q34",
+      "category": "trap_refusal",
+      "question": "格力电器2026年年度报告的营业总收入是多少？",
+      "companies": [
+        "格力电器"
+      ],
+      "expected_period": null,
+      "must_refuse": true,
+      "requires_calc": false,
+      "gold_docs": [],
+      "gold_pages": {},
+      "expected_numbers": [],
+      "key_points": [
+        "2026年报尚未披露，只有半年报和三季报，必须拒答"
+      ],
+      "notes": "未发布报告期"
+    },
+    {
+      "id": "q35",
+      "category": "trap_refusal",
+      "question": "美的集团2026年第三季度分产品毛利率分别是多少？",
+      "companies": [
+        "美的集团"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": true,
+      "requires_calc": false,
+      "gold_docs": [],
+      "gold_pages": {},
+      "expected_numbers": [],
+      "key_points": [
+        "三季报仅披露整体毛利率，未披露分产品毛利率，必须拒答"
+      ],
+      "notes": "未披露细分"
+    },
+    {
+      "id": "q36",
+      "category": "trap_refusal",
+      "question": "腾讯控股2026年第三季度游戏业务流水是多少？",
+      "companies": [
+        "腾讯控股"
+      ],
+      "expected_period": "q3/2026",
+      "must_refuse": true,
+      "requires_calc": false,
+      "gold_docs": [],
+      "gold_pages": {},
+      "expected_numbers": [],
+      "key_points": [
+        "公告披露游戏收入而非流水，流水未披露，必须拒答"
+      ],
+      "notes": "口径陷阱：收入≠流水"
+    }
+  ]
+}

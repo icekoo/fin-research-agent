@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/infiniflow/ragflow",
+  "tag": "v0.22.0",
+  "commit": "a36a0fe71c58993d629016b3f3eab224e25be306",
+  "files": {
+    "table_structure_recognizer.py": "0c7fc5c367f35a7724ae4586b135185d4565ce4dac275d9da4160c6b0add11ce",
+    "recognizer.py": "2721a13005c7976ce7d438445ea07b4a497bcd431fdc70284b9eaab1334a625d",
+    "pdf_parser.py": "27d0995d031f65f6a85437fbb25a51f17d697bea6774727d62dee0efab7c63f0",
+    "rag_tokenizer.py": "8d438051a02a8e9ab822a8bdf0432f648ecf2afd5ebb5ab2c9947e5640578559",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+}

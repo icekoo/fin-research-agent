@@ -1,0 +1,484 @@
+[
+  {
+    "doc_id": "sha256:7cc972f2d199e2ec3797cc5da479e8268afa59b77875770de3bcd3648242fb8c",
+    "source_file": "appliance/filings/格力电器/格力电器：2025年年度报告.pdf",
+    "metadata_file": "parsed_md/7cc972f2d199e2ec3797cc5da479e8268afa59b77875770de3bcd3648242fb8c/metadata.json",
+    "companies": [
+      "格力电器"
+    ],
+    "industry": "appliance",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:e7a252db3b7fa083ccf82461620b7e683328cb08bfc74b9312fc16085c7b5f0a",
+    "source_file": "appliance/filings/格力电器/格力电器：2026年三季度报告.pdf",
+    "metadata_file": "parsed_md/e7a252db3b7fa083ccf82461620b7e683328cb08bfc74b9312fc16085c7b5f0a/metadata.json",
+    "companies": [
+      "格力电器"
+    ],
+    "industry": "appliance",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:50da2e03fddbe9dd424d8fe7881f47fb34efa5d38c96aa9449c12e445c3b2dec",
+    "source_file": "appliance/filings/格力电器/格力电器：2026年半年度报告.pdf",
+    "metadata_file": "parsed_md/50da2e03fddbe9dd424d8fe7881f47fb34efa5d38c96aa9449c12e445c3b2dec/metadata.json",
+    "companies": [
+      "格力电器"
+    ],
+    "industry": "appliance",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:a31cd953cdb71baf5f2fbd999717c8115e4e67399ae21a5b5f019bd8cf8a4c74",
+    "source_file": "appliance/filings/美的集团/美的集团：2025年度报告.pdf",
+    "metadata_file": "parsed_md/a31cd953cdb71baf5f2fbd999717c8115e4e67399ae21a5b5f019bd8cf8a4c74/metadata.json",
+    "companies": [
+      "美的集团"
+    ],
+    "industry": "appliance",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:3fa68c48a22f1d3633942c0ef909d24f06f29910d355f0773b94b99d32218bd6",
+    "source_file": "appliance/filings/美的集团/美的集团：2026中期报告.pdf",
+    "metadata_file": "parsed_md/3fa68c48a22f1d3633942c0ef909d24f06f29910d355f0773b94b99d32218bd6/metadata.json",
+    "companies": [
+      "美的集团"
+    ],
+    "industry": "appliance",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:1dfd98027a675bc08a4061a59b6610aff1964675523816e421f39748e4291297",
+    "source_file": "appliance/filings/美的集团/美的集团：2026年第三季度报告.pdf",
+    "metadata_file": "parsed_md/1dfd98027a675bc08a4061a59b6610aff1964675523816e421f39748e4291297/metadata.json",
+    "companies": [
+      "美的集团"
+    ],
+    "industry": "appliance",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:0e0d32e884798806d53264d922b839abc264b5a476307895115340efb20987e5",
+    "source_file": "appliance/research/消费家电_上海证券_20260907_新消费行业周报：26H1家电龙头集中，关注AI创新赋能.pdf",
+    "metadata_file": "parsed_md/0e0d32e884798806d53264d922b839abc264b5a476307895115340efb20987e5/metadata.json",
+    "companies": [
+      "美的集团",
+      "格力电器"
+    ],
+    "industry": "appliance",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:907a49ec40086c2844ee80f788d8cdd34a618db3fcac25c5636ae13ef23cfd82",
+    "source_file": "appliance/research/消费家电_国信证券_20251114_家用电器行业专题：岁寒迎春来，抓住白电底部布局机遇期.pdf",
+    "metadata_file": "parsed_md/907a49ec40086c2844ee80f788d8cdd34a618db3fcac25c5636ae13ef23cfd82/metadata.json",
+    "companies": [
+      "美的集团",
+      "格力电器"
+    ],
+    "industry": "appliance",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:9809da76e056613eef829a7b8d2d96b276a844c056546d3c788245301c65bfee",
+    "source_file": "appliance/research/消费家电_汉鼎智库咨询_20260528_全球家电行业规模庞大，技术创新与需求升级引领行业增长.pdf",
+    "metadata_file": "parsed_md/9809da76e056613eef829a7b8d2d96b276a844c056546d3c788245301c65bfee/metadata.json",
+    "companies": [],
+    "industry": "appliance",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+    "source_file": "auto/filings/比亚迪/新能源车_比亚迪_2025年_年度报告.PDF",
+    "metadata_file": "parsed_md/710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b/metadata.json",
+    "companies": [
+      "比亚迪"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:89bbf1be2aaca2104330a41186c6fc2ac24d1dc8d5feb5b5f31e8355840130ec",
+    "source_file": "auto/filings/比亚迪/比亚迪：2026年三季度报告.pdf",
+    "metadata_file": "parsed_md/89bbf1be2aaca2104330a41186c6fc2ac24d1dc8d5feb5b5f31e8355840130ec/metadata.json",
+    "companies": [
+      "比亚迪"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:9a50f8a1ce2f9d7151ba6bad4151faa3c3b64528c5b7861888a960321a233aab",
+    "source_file": "auto/filings/比亚迪/比亚迪：2026年半年度报告.pdf",
+    "metadata_file": "parsed_md/9a50f8a1ce2f9d7151ba6bad4151faa3c3b64528c5b7861888a960321a233aab/metadata.json",
+    "companies": [
+      "比亚迪"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:92f70a31c93f2f1c2bcb9976cf8ea02dca496f1c715f3e4be4e50b6105110f02",
+    "source_file": "auto/filings/理想/理想汽车-Ｗ：2025年度报告.pdf",
+    "metadata_file": "parsed_md/92f70a31c93f2f1c2bcb9976cf8ea02dca496f1c715f3e4be4e50b6105110f02/metadata.json",
+    "companies": [
+      "理想汽车"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:565da5669763d46b3138e6f6d595217e0e167f1ceff25cede078eb8cfcc3d626",
+    "source_file": "auto/filings/理想/理想汽车-Ｗ：2026中期报告.pdf",
+    "metadata_file": "parsed_md/565da5669763d46b3138e6f6d595217e0e167f1ceff25cede078eb8cfcc3d626/metadata.json",
+    "companies": [
+      "理想汽车"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:c9dd35bc4c4e95a9c7d67c8f19400a07f7dd4813247a8b08bf3507f52253e054",
+    "source_file": "auto/filings/理想/理想汽车-Ｗ：内幕消息 截至2026年9月30日止季度的未经审计财务业绩.pdf",
+    "metadata_file": "parsed_md/c9dd35bc4c4e95a9c7d67c8f19400a07f7dd4813247a8b08bf3507f52253e054/metadata.json",
+    "companies": [
+      "理想汽车"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:3418328515d20826ac5c72bc3b0d6337e0ef82caf396ddd915cc5c3f6e86287c",
+    "source_file": "auto/filings/长安汽车/长安汽车：2025年年度报告.pdf",
+    "metadata_file": "parsed_md/3418328515d20826ac5c72bc3b0d6337e0ef82caf396ddd915cc5c3f6e86287c/metadata.json",
+    "companies": [
+      "长安汽车"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:576a588f6ab1031415245bdbf52723036bce66786ca0be8b766fa4bf54f6fddf",
+    "source_file": "auto/filings/长安汽车/长安汽车：2026年三季度报告.pdf",
+    "metadata_file": "parsed_md/576a588f6ab1031415245bdbf52723036bce66786ca0be8b766fa4bf54f6fddf/metadata.json",
+    "companies": [
+      "长安汽车"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:bd68259e35bda20271d5945dd2f7094d13569db7dcd6c3b2426b1e42f0ded0c5",
+    "source_file": "auto/filings/长安汽车/长安汽车：2026年半年度报告.pdf",
+    "metadata_file": "parsed_md/bd68259e35bda20271d5945dd2f7094d13569db7dcd6c3b2426b1e42f0ded0c5/metadata.json",
+    "companies": [
+      "长安汽车"
+    ],
+    "industry": "auto",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:2af3ce40bdc4d94de88d10336434db90d7f0e66f657df1257d598da6857dacce",
+    "source_file": "auto/research/新能源车_上海证券_20260707_汽车行业2026年中期投资策略：汽车出海+智能化提速，机器人应用场景加快落地.pdf",
+    "metadata_file": "parsed_md/2af3ce40bdc4d94de88d10336434db90d7f0e66f657df1257d598da6857dacce/metadata.json",
+    "companies": [
+      "比亚迪",
+      "长安汽车"
+    ],
+    "industry": "auto",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:ee84aaa8e30732286ccef03e12836c57ff96f51746d3c5deae8ce3e714f85efe",
+    "source_file": "auto/research/新能源车_中投产业研究院_20260528_2026年智能网联汽车行业深度分析报告.pdf",
+    "metadata_file": "parsed_md/ee84aaa8e30732286ccef03e12836c57ff96f51746d3c5deae8ce3e714f85efe/metadata.json",
+    "companies": [
+      "比亚迪"
+    ],
+    "industry": "auto",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:e3b59f059f3b2ee0d4264fbb6349f056f3d5e4d8bca0107aef3ecdb5a72d7dd7",
+    "source_file": "auto/research/新能源车_国元证券_20261014_汽车行业深度报告：从产品出口到体系出海，中国车企全球化进程加速.pdf",
+    "metadata_file": "parsed_md/e3b59f059f3b2ee0d4264fbb6349f056f3d5e4d8bca0107aef3ecdb5a72d7dd7/metadata.json",
+    "companies": [
+      "比亚迪"
+    ],
+    "industry": "auto",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:7d7048e7203e58c97feb0e0623bb53981b952170132ecf6161ee8f884e13cd9d",
+    "source_file": "auto/research/新能源车_大公国际_20260921_汽车行业：2026年上半年汽车行业运行态势、竞争格局及发展展望.pdf",
+    "metadata_file": "parsed_md/7d7048e7203e58c97feb0e0623bb53981b952170132ecf6161ee8f884e13cd9d/metadata.json",
+    "companies": [
+      "比亚迪"
+    ],
+    "industry": "auto",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:d19f183452e9b8d0c47bcb7543dcbf435b585b2610759b42c0cba7c13f7361c7",
+    "source_file": "internet/filings/腾讯控股/腾讯控股：2025 年报.pdf",
+    "metadata_file": "parsed_md/d19f183452e9b8d0c47bcb7543dcbf435b585b2610759b42c0cba7c13f7361c7/metadata.json",
+    "companies": [
+      "腾讯控股"
+    ],
+    "industry": "internet",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:6231374bc3d7bd104fcebb7735f9692050b55be32fa0f34d7d7f20478efa71f1",
+    "source_file": "internet/filings/腾讯控股/腾讯控股：中期报告 2026.pdf",
+    "metadata_file": "parsed_md/6231374bc3d7bd104fcebb7735f9692050b55be32fa0f34d7d7f20478efa71f1/metadata.json",
+    "companies": [
+      "腾讯控股"
+    ],
+    "industry": "internet",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:a66964468491e2e518c7dbd5a4313c78f1cbe8975eabf2141512b5e28f3bfbcf",
+    "source_file": "internet/filings/腾讯控股/腾讯控股：截至二零二六年九月三十日止三个月及九个月业绩公布.pdf",
+    "metadata_file": "parsed_md/a66964468491e2e518c7dbd5a4313c78f1cbe8975eabf2141512b5e28f3bfbcf/metadata.json",
+    "companies": [
+      "腾讯控股"
+    ],
+    "industry": "internet",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:2e75840255e2c8a71d63d8ba21fb947126005f17bedd41ae0e742f878405b4f5",
+    "source_file": "internet/filings/阿里巴巴/阿里巴巴-W：2026年九月底止季度业绩及截至2026年9月30日止六个月中期业绩公告.pdf",
+    "metadata_file": "parsed_md/2e75840255e2c8a71d63d8ba21fb947126005f17bedd41ae0e742f878405b4f5/metadata.json",
+    "companies": [
+      "阿里巴巴"
+    ],
+    "industry": "internet",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:aa80e6d70869d9b0a4681915c63a1f0386a22bc0a54734c4ef6a5e5a430c9393",
+    "source_file": "internet/filings/阿里巴巴/阿里巴巴-W：2026年六月底止季度业绩公告.pdf",
+    "metadata_file": "parsed_md/aa80e6d70869d9b0a4681915c63a1f0386a22bc0a54734c4ef6a5e5a430c9393/metadata.json",
+    "companies": [
+      "阿里巴巴"
+    ],
+    "industry": "internet",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:e39fbf9c80866759b20cf005f8b1b54301e6ae2ec092aed1d774d954e44fb350",
+    "source_file": "internet/filings/阿里巴巴/阿里巴巴-W：2026财务年度报告.pdf",
+    "metadata_file": "parsed_md/e39fbf9c80866759b20cf005f8b1b54301e6ae2ec092aed1d774d954e44fb350/metadata.json",
+    "companies": [
+      "阿里巴巴"
+    ],
+    "industry": "internet",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:5668583aba09cd5bf07d8d87e1fc6aa57c205114feada2698731d4766bfdd0b5",
+    "source_file": "internet/research/互联网AI_36氪研究院_20260924_《2026年中国AI Agent行业发展研究报告》：从模型能力到任务执行，从单点应用到智能协同.pdf",
+    "metadata_file": "parsed_md/5668583aba09cd5bf07d8d87e1fc6aa57c205114feada2698731d4766bfdd0b5/metadata.json",
+    "companies": [
+      "字节跳动"
+    ],
+    "industry": "internet",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:44b51e7f87df34d5ff4c013c76413b113511a8f4922714eb910c735081e982fd",
+    "source_file": "internet/research/互联网AI_中邮证券_20251215_人工智能行业2026AI年度策略：大厂链入口争夺战.pdf",
+    "metadata_file": "parsed_md/44b51e7f87df34d5ff4c013c76413b113511a8f4922714eb910c735081e982fd/metadata.json",
+    "companies": [
+      "字节跳动"
+    ],
+    "industry": "internet",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:9a17be5c36ec6b93b4f72f1f6d06f6ea30e7cafc68cf9a53b7eca88fba676884",
+    "source_file": "internet/research/互联网AI_国新证券_20260824_计算机行业研究：AI算力紧约束与利润分化.pdf",
+    "metadata_file": "parsed_md/9a17be5c36ec6b93b4f72f1f6d06f6ea30e7cafc68cf9a53b7eca88fba676884/metadata.json",
+    "companies": [
+      "阿里巴巴",
+      "字节跳动"
+    ],
+    "industry": "internet",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:d64c410832f22f5127277bad6dc357c664aede523561af99150c494857fd3aa5",
+    "source_file": "semi/filings/中微公司/中微公司：2025年年度报告.pdf",
+    "metadata_file": "parsed_md/d64c410832f22f5127277bad6dc357c664aede523561af99150c494857fd3aa5/metadata.json",
+    "companies": [
+      "中微公司"
+    ],
+    "industry": "semi",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:182e2062fed950cd32310099cdf47f392c791440ce251f5e3bab7137dbc932fe",
+    "source_file": "semi/filings/中微公司/中微公司：2026年半年度报告.pdf",
+    "metadata_file": "parsed_md/182e2062fed950cd32310099cdf47f392c791440ce251f5e3bab7137dbc932fe/metadata.json",
+    "companies": [
+      "中微公司"
+    ],
+    "industry": "semi",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:d40513c66998f2ccb3faadb8b99818aaf1f8bfeedc2b7e7a961e111541379d1e",
+    "source_file": "semi/filings/中微公司/中微公司：2026年第三季度报告.pdf",
+    "metadata_file": "parsed_md/d40513c66998f2ccb3faadb8b99818aaf1f8bfeedc2b7e7a961e111541379d1e/metadata.json",
+    "companies": [
+      "中微公司"
+    ],
+    "industry": "semi",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:af09ac4951073e650f8d4f428a7eaea6977e18a162cfb042000408a3fc49d50f",
+    "source_file": "semi/filings/北方华创/北方华创：2025年年度报告.pdf",
+    "metadata_file": "parsed_md/af09ac4951073e650f8d4f428a7eaea6977e18a162cfb042000408a3fc49d50f/metadata.json",
+    "companies": [
+      "北方华创"
+    ],
+    "industry": "semi",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:a0f8d84ab724f7c62b690d6504215602a623fc185c53c9e1079cd40653c600b9",
+    "source_file": "semi/filings/北方华创/北方华创：2026年三季度报告.pdf",
+    "metadata_file": "parsed_md/a0f8d84ab724f7c62b690d6504215602a623fc185c53c9e1079cd40653c600b9/metadata.json",
+    "companies": [
+      "北方华创"
+    ],
+    "industry": "semi",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:d1126db582cc8521907d9c6b5cca767c94606e8d15b19a0672235550b9cc88e2",
+    "source_file": "semi/filings/北方华创/北方华创：2026年半年度报告.pdf",
+    "metadata_file": "parsed_md/d1126db582cc8521907d9c6b5cca767c94606e8d15b19a0672235550b9cc88e2/metadata.json",
+    "companies": [
+      "北方华创"
+    ],
+    "industry": "semi",
+    "doc_type": "filing",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:7f3adfdafe87ad6202808705be1ec5117c84ce3f5929ffd1202dca94e97efcce",
+    "source_file": "semi/research/半导体设备_东吴证券_20260227_2026年度半导体设备行业策略：看好存储&先进逻辑扩产，设备商国产化迎新机遇.pdf",
+    "metadata_file": "parsed_md/7f3adfdafe87ad6202808705be1ec5117c84ce3f5929ffd1202dca94e97efcce/metadata.json",
+    "companies": [
+      "北方华创",
+      "中微公司"
+    ],
+    "industry": "semi",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:a8f11538564763fe642b2f390b708fcfdfcbb8067629cbd98ab9b11e9b466bcf",
+    "source_file": "semi/research/半导体设备_东吴证券_20260519_半导体设备2025年报&2026年一季报总结：前后道设备商业绩持续高增，看好先进产能扩产&设备国产化率提升.pdf",
+    "metadata_file": "parsed_md/a8f11538564763fe642b2f390b708fcfdfcbb8067629cbd98ab9b11e9b466bcf/metadata.json",
+    "companies": [
+      "北方华创",
+      "中微公司"
+    ],
+    "industry": "semi",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  },
+  {
+    "doc_id": "sha256:ee1ff632fb879605b6f64751dcb922fdb707fe0297eade9809107fd8e378f0bc",
+    "source_file": "semi/research/半导体设备_国金证券_20261122_电子行业研究：继续关注自主可控主线.pdf",
+    "metadata_file": "parsed_md/ee1ff632fb879605b6f64751dcb922fdb707fe0297eade9809107fd8e378f0bc/metadata.json",
+    "companies": [],
+    "industry": "semi",
+    "doc_type": "research",
+    "metadata_status": "needs_review",
+    "status": "completed_with_review"
+  }
+]
