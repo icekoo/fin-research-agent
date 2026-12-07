@@ -189,20 +189,3 @@ fin-research-agent/
 └── README.md
 ```
 
-## 文档与台账
-
-- [10 天实施方案](金融研报Agent_10天实施方案.md)
-- [40 份 PDF 语料清单与入库规范](具体实施/36份PDF语料清单与入库规范.md)
-- [表格元数据、跨页合并与行组切块](具体实施/表格元数据_跨页合并与行组切块.md)
-- [规则与视觉混合解析说明](具体实施/规则与视觉混合解析说明.md)
-- [正文与表格内容块关联](具体实施/正文与表格内容块关联.md)
-- [全量处理与验收说明](具体实施/全量PDF处理与验收.md)
-- [Badcase 归因库](docs/badcase_ledger.md) · [开发日志](docs/dev_log.md)
-- 数据侧：[处理报告](data/processing_report.json) · [完整性审计](data/corpus_audit.json) · [文档清单](data/document_manifest.json)
-
-## 已知限制与后续
-
-- `expected_period` 目前是单值，跨期题（q28/q29）的 Period Purity 被结构性压低（0.7 / 0.5）。
-  计划改为 `expected_periods: ["q3", "semi_annual"]` 后重算，而不是放宽现有判定。
-- 223 条切片仍带 `review_required` 标记，财务单元格未逐格人工验真；检索命中不等于数值已验。
-- 时延 30.0s 未做流式与缓存优化，当前优先保障可解释性（每步 trace 可回查）。
